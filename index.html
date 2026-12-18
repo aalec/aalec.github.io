@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alec Farid</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("aalec-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-wrap">
+    <header class="site-header">
+      <a class="brand" href="./index.html">
+        <span class="brand-name">aalec.co</span>
+      </a>
+
+      <div class="header-controls">
+        <div class="dropdown" data-dropdown>
+          <button
+            class="dropdown-trigger"
+            type="button"
+            data-dropdown-trigger
+            aria-expanded="false"
+            aria-haspopup="true"
+          >
+            <span>Links</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a role="menuitem" href="https://www.linkedin.com/in/alecfarid/" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a role="menuitem" href="https://scholar.google.com/citations?user=jyCHqGwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+              <span>Google Scholar</span>
+              <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <h1 class="page-title">Alec Farid</h1>
+
+      <div class="home-intro">
+        <div class="home-avatar">
+          <img src="./assets/images/portrait.jpg" alt="Alec Farid" width="108" height="108" />
+        </div>
+
+        <div class="bio">
+          <p>
+            I work as a software engineer in the driver understanding and evaluation team at
+            <a href="https://waymo.com/" target="_blank" rel="noopener noreferrer">Waymo</a>
+            to build an intelligent system that can safely interact with humans and navigate complex scenarios.
+          </p>
+          <p>
+            I graduated with a PhD in Robotics and Machine Learning from Princeton University in early 2023.
+            I worked in the
+            <a href="https://irom-lab.princeton.edu/" target="_blank" rel="noopener noreferrer">Intelligent Robot Motion Lab (IRoM Lab)</a>
+            advised by Ani Majumdar. My research focused on guaranteeing safety of robotic agents when deployed in new settings.
+          </p>
+          <p>
+            In my spare time, I like to
+            <a href="./origami.html">fold origami</a>,
+            <a href="./workshop.html">construct things</a>, and
+            <a href="https://www.youtube.com/@aalec" target="_blank" rel="noopener noreferrer">drive</a>.
+          </p>
+        </div>
+      </div>
+
+      <section class="home-sections" aria-label="Projects">
+        <div class="preview-block">
+          <div class="preview-head">
+            <a class="preview-link" href="./origami.html">
+              <span>Origami</span>
+              <span class="preview-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="preview-strip">
+            <a class="preview-thumb" href="./origami.html" aria-label="Origami">
+              <img src="./assets/images/origami-01-five-tetrahedra.jpg" alt="" loading="lazy" />
+            </a>
+            <a class="preview-thumb" href="./origami.html" aria-label="Origami">
+              <img src="./assets/images/origami-04-interlocking-cubes.jpg" alt="" loading="lazy" />
+            </a>
+            <a class="preview-thumb" href="./origami.html" aria-label="Origami">
+              <img src="./assets/images/origami-07-red-green.jpg" alt="" loading="lazy" />
+            </a>
+            <a class="preview-thumb" href="./origami.html" aria-label="Origami">
+              <img src="./assets/images/origami-08-teal.jpg" alt="" loading="lazy" />
+            </a>
+          </div>
+        </div>
+
+        <div class="preview-block">
+          <div class="preview-head">
+            <a class="preview-link" href="./workshop.html">
+              <span>Workshop</span>
+              <span class="preview-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="preview-strip">
+            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+              <img src="./assets/images/table-01-finished.jpg" alt="" loading="lazy" />
+            </a>
+            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+              <img src="./assets/images/project-01-penny-dodecahedron.jpg" alt="" loading="lazy" />
+            </a>
+            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+              <img src="./assets/images/project-04-chess-board.jpg" alt="" loading="lazy" />
+            </a>
+            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+              <img src="./assets/images/project-05-walnut-cutting-board.jpg" alt="" loading="lazy" />
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
