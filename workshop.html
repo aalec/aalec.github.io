@@ -9,15 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/styles.css" />
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem("aalec-theme");
-        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
-      } catch (_) {}
-    })();
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,77 +18,42 @@
       <a class="brand" href="./index.html">
         <span class="brand-name">aalec.co</span>
       </a>
-
-      <div class="header-controls">
-        <div class="dropdown" data-dropdown>
-          <button
-            class="dropdown-trigger"
-            type="button"
-            data-dropdown-trigger
-            aria-expanded="false"
-            aria-haspopup="true"
-          >
-            <span>Links</span>
-            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
-          </button>
-          <div class="dropdown-menu" role="menu">
-            <a role="menuitem" href="https://www.linkedin.com/in/alecfarid/" target="_blank" rel="noopener noreferrer">
-              <span>LinkedIn</span>
-              <span class="ext-arrow" aria-hidden="true">↗</span>
-            </a>
-            <a role="menuitem" href="https://scholar.google.com/citations?user=jyCHqGwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
-              <span>Google Scholar</span>
-              <span class="ext-arrow" aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
-
-        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle color theme">
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-          </svg>
-        </button>
-      </div>
     </header>
 
     <main id="main">
       <a class="back-link" href="./index.html">← Home</a>
       <h1 class="page-title">Workshop</h1>
 
-      <div class="gallery-grid">
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/table-01-finished.jpg" alt="" loading="lazy" />
-        </figure>
+      <div class="gallery-rows">
+        <div class="gallery-row">
+          <figure class="gallery-item" style="--ratio: 1.3333" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/table-01-finished.jpg" alt="" loading="lazy" />
+          </figure>
+          <figure class="gallery-item" style="--ratio: 1.2558" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/project-04-chess-board.jpg" alt="" loading="lazy" />
+          </figure>
+          <figure class="gallery-item" style="--ratio: 1.1852" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/project-05-walnut-cutting-board.jpg" alt="" loading="lazy" />
+          </figure>
+        </div>
 
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/project-01-penny-dodecahedron.jpg" alt="" loading="lazy" />
-        </figure>
+        <div class="gallery-row">
+          <figure class="gallery-item" style="--ratio: 1.1006" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/project-01-penny-dodecahedron.jpg" alt="" loading="lazy" />
+          </figure>
+          <figure class="gallery-item" style="--ratio: 1.7907" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/project-03-penny-net.jpg" alt="" loading="lazy" />
+          </figure>
+        </div>
 
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/project-03-penny-net.jpg" alt="" loading="lazy" />
-        </figure>
-
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/project-04-chess-board.jpg" alt="" loading="lazy" />
-        </figure>
-
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/project-05-walnut-cutting-board.jpg" alt="" loading="lazy" />
-        </figure>
-
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/project-02-geometric-envelope.jpg" alt="" loading="lazy" />
-        </figure>
-
-        <figure class="gallery-item" data-lightbox-item data-gallery-group="workshop">
-          <img src="./assets/images/project-06-circular-line-art.jpg" alt="" loading="lazy" />
-        </figure>
+        <div class="gallery-row">
+          <figure class="gallery-item" style="--ratio: 1.5667" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/project-02-geometric-envelope.jpg" alt="" loading="lazy" />
+          </figure>
+          <figure class="gallery-item" style="--ratio: 1.6890" data-lightbox-item data-gallery-group="workshop">
+            <img src="./assets/images/project-06-circular-line-art.jpg" alt="" loading="lazy" />
+          </figure>
+        </div>
       </div>
     </main>
   </div>

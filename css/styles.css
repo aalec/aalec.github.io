@@ -1,39 +1,11 @@
 /* ==========================================================================
-   aalec.co — Minimal Personal Site Stylesheet
-   Single-column minimal layout with top-right Links dropdown, light/dark
-   mode, clean photo galleries, and multi-photo project viewer.
+   aalec.co — Minimal Personal Site Stylesheet (Dark Mode)
+   Single-column minimal layout, clean photo galleries, and lightbox viewer.
    ========================================================================== */
 
 :root {
-  --bg: #fcfcfa;
-  --bg-subtle: #f3f2ee;
-  --surface: #ffffff;
-  --ink: #161619;
-  --ink-secondary: #4c4b53;
-  --ink-muted: #787781;
-  --border: rgba(22, 22, 25, 0.1);
-  --border-strong: rgba(22, 22, 25, 0.22);
+  color-scheme: dark;
 
-  --accent: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-border: rgba(29, 78, 216, 0.28);
-
-  --shadow-sm: 0 1px 2px rgba(22, 22, 25, 0.04);
-  --shadow-md: 0 12px 28px -12px rgba(22, 22, 25, 0.16);
-  --shadow-lg: 0 24px 60px -16px rgba(0, 0, 0, 0.45);
-
-  --radius-sm: 8px;
-  --radius-md: 11px;
-  --radius-lg: 14px;
-  --radius-pill: 999px;
-
-  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-
-  --content-max: 740px;
-}
-
-[data-theme="dark"] {
   --bg: #111216;
   --bg-subtle: #181a20;
   --surface: #1b1d24;
@@ -50,6 +22,16 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
   --shadow-md: 0 14px 32px -12px rgba(0, 0, 0, 0.56);
   --shadow-lg: 0 28px 64px -16px rgba(0, 0, 0, 0.72);
+
+  --radius-sm: 8px;
+  --radius-md: 11px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --content-max: 740px;
 }
 
 /* Base Reset */
@@ -71,7 +53,6 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.68;
-  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 img {
@@ -156,130 +137,6 @@ button {
   line-height: 1.2;
 }
 
-.header-controls {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-/* Links Dropdown */
-.dropdown {
-  position: relative;
-}
-
-.dropdown-trigger {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  height: 34px;
-  padding: 0 12px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--ink-secondary);
-  font-size: 13.5px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-}
-
-.dropdown-trigger:hover,
-.dropdown.is-open .dropdown-trigger {
-  color: var(--ink);
-  background: var(--bg-subtle);
-  border-color: var(--border-strong);
-}
-
-.dropdown-chevron {
-  width: 14px;
-  height: 14px;
-  transition: transform 0.16s ease;
-}
-
-.dropdown.is-open .dropdown-chevron {
-  transform: rotate(180deg);
-}
-
-.dropdown-menu {
-  position: absolute;
-  top: calc(100% + 8px);
-  right: 0;
-  z-index: 80;
-  min-width: 176px;
-  padding: 6px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border);
-  background: var(--surface);
-  box-shadow: var(--shadow-md);
-  display: none;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.dropdown.is-open .dropdown-menu {
-  display: flex;
-}
-
-.dropdown-menu a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 8px 10px;
-  border-radius: var(--radius-sm);
-  font-size: 14px;
-  font-weight: 450;
-  color: var(--ink-secondary);
-}
-
-.dropdown-menu a:hover {
-  color: var(--ink);
-  background: var(--bg-subtle);
-}
-
-.ext-arrow {
-  font-size: 12px;
-  opacity: 0.68;
-}
-
-/* Theme Button */
-.icon-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--ink-muted);
-  cursor: pointer;
-  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-}
-
-.icon-btn:hover {
-  color: var(--ink);
-  background: var(--bg-subtle);
-  border-color: var(--border-strong);
-}
-
-.icon-btn svg {
-  width: 16px;
-  height: 16px;
-}
-
-.theme-toggle .icon-sun {
-  display: none;
-}
-
-[data-theme="dark"] .theme-toggle .icon-sun {
-  display: block;
-}
-
-[data-theme="dark"] .theme-toggle .icon-moon {
-  display: none;
-}
-
 /* ==========================================================================
    Typography & Home Page
    ========================================================================== */
@@ -355,6 +212,29 @@ button {
 .bio a:hover {
   color: var(--accent);
   border-bottom-color: var(--accent);
+}
+
+.bio .inline-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: -0.22em;
+  margin-left: 3px;
+  padding: 2px;
+  border-bottom: 0;
+  color: var(--ink-secondary);
+  border-radius: 4px;
+}
+
+.bio .inline-icon-link:hover {
+  color: var(--accent);
+  border-bottom: 0;
+}
+
+.bio .inline-icon-link svg {
+  width: 17px;
+  height: 17px;
+  display: block;
 }
 
 /* Home Sections */
@@ -436,24 +316,17 @@ button {
   transform: scale(1.04);
 }
 
-/* Compact External Project Row */
-.project-row {
+/* Justified natural-aspect preview strip (zero cropping for landscape photos) */
+.preview-strip--justified {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
-  padding-top: 22px;
-  border-top: 1px solid var(--border);
+  align-items: stretch;
+  gap: 10px;
 }
 
-.project-row-sub {
-  font-size: 13.5px;
-  font-weight: 450;
-  color: var(--ink-muted);
-}
-
-.project-row-sub:hover {
-  color: var(--ink);
+.preview-strip--justified .preview-thumb {
+  aspect-ratio: var(--ratio, 1.25);
+  flex: var(--ratio, 1.25) 1 0%;
+  min-width: 0;
 }
 
 /* ==========================================================================
@@ -506,33 +379,23 @@ button {
   transform: scale(1.03);
 }
 
-/* Subtle Multi-Photo Stack Badge (icon + count only, no text labels) */
-.stack-badge {
-  position: absolute;
-  top: 9px;
-  right: 9px;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 4px 7px;
-  border-radius: var(--radius-pill);
-  background: rgba(15, 16, 20, 0.68);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  font-size: 11.5px;
-  font-weight: 500;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-  pointer-events: none;
+/* Justified natural-aspect gallery rows (zero cropping) */
+.gallery-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
-.stack-badge svg {
-  width: 12px;
-  height: 12px;
-  flex-shrink: 0;
+.gallery-row {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+}
+
+.gallery-row .gallery-item {
+  aspect-ratio: var(--ratio, 1.33);
+  flex: var(--ratio, 1.33) 1 0%;
+  min-width: 0;
 }
 
 /* ==========================================================================
@@ -710,6 +573,18 @@ button {
 
   .preview-strip {
     gap: 8px;
+  }
+
+  .preview-strip--justified {
+    gap: 6px;
+  }
+
+  .gallery-rows {
+    gap: 10px;
+  }
+
+  .gallery-row {
+    gap: 10px;
   }
 
   .lightbox {

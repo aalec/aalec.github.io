@@ -9,15 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/styles.css" />
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem("aalec-theme");
-        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
-      } catch (_) {}
-    })();
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,43 +18,6 @@
       <a class="brand" href="./index.html">
         <span class="brand-name">aalec.co</span>
       </a>
-
-      <div class="header-controls">
-        <div class="dropdown" data-dropdown>
-          <button
-            class="dropdown-trigger"
-            type="button"
-            data-dropdown-trigger
-            aria-expanded="false"
-            aria-haspopup="true"
-          >
-            <span>Links</span>
-            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
-          </button>
-          <div class="dropdown-menu" role="menu">
-            <a role="menuitem" href="https://www.linkedin.com/in/alecfarid/" target="_blank" rel="noopener noreferrer">
-              <span>LinkedIn</span>
-              <span class="ext-arrow" aria-hidden="true">↗</span>
-            </a>
-            <a role="menuitem" href="https://scholar.google.com/citations?user=jyCHqGwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
-              <span>Google Scholar</span>
-              <span class="ext-arrow" aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
-
-        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle color theme">
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-          </svg>
-        </button>
-      </div>
     </header>
 
     <main id="main">
@@ -76,21 +30,22 @@
 
         <div class="bio">
           <p>
-            I work as a software engineer in the driver understanding and evaluation team at
-            <a href="https://waymo.com/" target="_blank" rel="noopener noreferrer">Waymo</a>
-            to build an intelligent system that can safely interact with humans and navigate complex scenarios.
+            I work as an ML engineer in the driver understanding and evaluation team at Waymo.
+            <a class="inline-icon-link" href="https://www.linkedin.com/in/alecfarid/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
           </p>
           <p>
-            I graduated with a PhD in Robotics and Machine Learning from Princeton University in early 2023.
-            I worked in the
+            I graduated with a PhD in Robotics and Machine Learning from Princeton University in 2023. I worked in the
             <a href="https://irom-lab.princeton.edu/" target="_blank" rel="noopener noreferrer">Intelligent Robot Motion Lab (IRoM Lab)</a>
-            advised by Ani Majumdar. My research focused on guaranteeing safety of robotic agents when deployed in new settings.
-          </p>
-          <p>
-            In my spare time, I like to
-            <a href="./origami.html">fold origami</a>,
-            <a href="./workshop.html">construct things</a>, and
-            <a href="https://www.youtube.com/@aalec" target="_blank" rel="noopener noreferrer">drive</a>.
+            advised by Ani Majumdar. My research focused on guaranteeing safety of robots when deployed in new settings.
+            <a class="inline-icon-link" href="https://scholar.google.com/citations?user=jyCHqGwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z" />
+              </svg>
+            </a>
           </p>
         </div>
       </div>
@@ -126,17 +81,17 @@
               <span class="preview-arrow" aria-hidden="true">→</span>
             </a>
           </div>
-          <div class="preview-strip">
-            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+          <div class="preview-strip preview-strip--justified">
+            <a class="preview-thumb" style="--ratio: 1.3333" href="./workshop.html" aria-label="Workshop">
               <img src="./assets/images/table-01-finished.jpg" alt="" loading="lazy" />
             </a>
-            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+            <a class="preview-thumb" style="--ratio: 1.1006" href="./workshop.html" aria-label="Workshop">
               <img src="./assets/images/project-01-penny-dodecahedron.jpg" alt="" loading="lazy" />
             </a>
-            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+            <a class="preview-thumb" style="--ratio: 1.2558" href="./workshop.html" aria-label="Workshop">
               <img src="./assets/images/project-04-chess-board.jpg" alt="" loading="lazy" />
             </a>
-            <a class="preview-thumb" href="./workshop.html" aria-label="Workshop">
+            <a class="preview-thumb" style="--ratio: 1.1852" href="./workshop.html" aria-label="Workshop">
               <img src="./assets/images/project-05-walnut-cutting-board.jpg" alt="" loading="lazy" />
             </a>
           </div>
@@ -144,7 +99,5 @@
       </section>
     </main>
   </div>
-
-  <script src="./js/main.js"></script>
 </body>
 </html>
